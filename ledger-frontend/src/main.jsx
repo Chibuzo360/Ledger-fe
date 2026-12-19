@@ -6,7 +6,7 @@ import ProtectedRoute from './components/ProtectedRoute';
 import AppLayout from './components/AppLayout'; 
 import LoginPage from './pages/LoginPage';     
 import DashboardPage from './pages/DashboardPage';
-import RegisterPage from './pages/RegistrationPage';
+import RegisterPage from './pages/RegisterPage';
 import TransactionsPage from './pages/TransactionsPage';
 import ExpensesPage from './pages/ExpensesPage';
 import RetailersPage from './pages/RetailersPage';
@@ -15,7 +15,7 @@ import StockInPage from './pages/StockInPage'; // Import the StockInPage compone
 
 // import './index.css'; 
 
-// Temporary placeholders until we build the real pages
+// Temporary placeholders until I build the real pages
 // const TransactionsPlaceholder = () => <div style={{ padding: 50 }}><h2>Transactions Table</h2></div>;
 
 ReactDOM.createRoot(document.getElementById('root')).render(
@@ -46,7 +46,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
           </Route>
           
           {/* Root redirect: Send users to /dashboard by default */}
-          <Route path="/" element={<Navigate to="/dashboard" replace />} />
+          <Route path="*" element={<Navigate to="/dashboard" replace />} />
         </Routes>
       </BrowserRouter>
     </AuthProvider>

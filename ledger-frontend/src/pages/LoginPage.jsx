@@ -6,7 +6,7 @@ import { Form, Input, Card, Button, message } from "antd";
 
 const LoginPage = () => {
   const { login } = useAuth();
-  const navigate = useNavigate(); // i'll use this to hook in to my react router dm to handle navigation
+  const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
 
   const onFinish = async (values) => {
@@ -21,7 +21,6 @@ const LoginPage = () => {
       console.error(error);
 
       if (!error.response) {
-        // No response = server is down or network error
         message.error("Server is unreachable. Please check your connection.");
       } else if (error.response.status === 401) {
         message.error("Invalid email/phone or password.");
@@ -47,7 +46,7 @@ const LoginPage = () => {
     >
       <Card
         title="CAV Ledger Login"
-        style={{ width: 400, boxShadow: "0 4px 12px rgba(0,0,0,0.1)" }}
+        style={{ width: 400, maxWidth: "90vw", boxShadow: "0 4px 12px rgba(0,0,0,0.1)" }}
       >
         <Form name="login_form" onFinish={onFinish} layout="vertical">
           <Form.Item
@@ -60,7 +59,7 @@ const LoginPage = () => {
               },
             ]}
           >
-            <Input placeholder="Enter email or phone" />
+            <Input placeholder="Enter email or phone" autoComplete="username" />
           </Form.Item>
 
           <Form.Item
@@ -68,7 +67,7 @@ const LoginPage = () => {
             name="password"
             rules={[{ required: true, message: "Please input your password!" }]}
           >
-            <Input.Password placeholder="Enter password" />
+            <Input.Password placeholder="Enter password" autoComplete="current-password" />
           </Form.Item>
 
           <Form.Item>

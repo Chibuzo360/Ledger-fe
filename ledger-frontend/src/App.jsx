@@ -14,6 +14,10 @@ function App() {
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
           <img src={viteLogo} className="vite" alt="Vite logo" />
+             <link rel="icon" href="/favicon.ico" sizes="32x32" />
+   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+   <title>CAV Ledger</title>
         </div>
         <div>
           <h1>Get started</h1>
