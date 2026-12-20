@@ -13,7 +13,7 @@ This repo is the React frontend. The Spring Boot backend lives in [Chibuzo360/Le
 | Role | Login | Password |
 | --- | --- | --- |
 | Director | _add demo login_ | _add demo password_ |
-| Worker | _add demo login_ | _add demo password_ |
+| Worker | 12345678XI | code123IV |
 
 ## Why this exists
 
